@@ -14,7 +14,7 @@ private double bono;
         return getBono()+getSalariobase();
     }
     public double mostarDetalles(){
-        System.out.println("El gerente es: "+getNombre()+"y el salario es: "+calcularSalario());
+        System.out.println("El gerente es: "+getNombre()+" y el salario es: "+calcularSalario());
         return 0; 
     }
 }
