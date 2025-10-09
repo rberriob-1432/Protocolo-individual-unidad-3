@@ -11,7 +11,7 @@ public double getRadio(){
 }
     @Override
     public double calcularArea() {
-return Math.PI *(Math.pow(radio, 2));
+return Math.PI *(Math.pow(getRadio(), 2));
     }
    public void mostrarResultados(){
     System.out.println("El area es: "+(calcularArea()));
